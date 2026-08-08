@@ -1,0 +1,16 @@
+.omx/
+.env
+.env.local
+node_modules/
+.next/
+dist/
+build/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+frontend/.next/
+frontend/node_modules/
+backend/.venv/
